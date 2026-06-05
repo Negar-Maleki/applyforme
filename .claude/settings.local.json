@@ -4,7 +4,12 @@
       "Bash(npm run *)",
       "Bash(cmd /c \"rmdir /s /q \\\\\"C:\\\\Users\\\\Reza\\\\Dropbox\\\\Negar\\\\web-development\\\\applyForMe\\\\ApplyForMe\\\\node_modules\\\\\"\")",
       "Bash(npm install *)",
-      "Bash(npm --version)"
+      "Bash(npm --version)",
+      "Bash(echo \"Dev server PID: $!\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/dashboard/jobs)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(cat /tmp/devlog.txt 2>&1 | tail -30)",
+      "Read(//tmp/**)"
     ]
   }
 }
